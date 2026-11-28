@@ -74,7 +74,7 @@ export default function Hero() {
             {/* Photo */}
             <div className="relative w-72 h-80 sm:w-80 sm:h-96 rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
               <img
-                src="/73cd2f2b-7d6c-499b-a16b-ac7c147ecee0.jpeg"
+                src={`${import.meta.env.BASE_URL}73cd2f2b-7d6c-499b-a16b-ac7c147ecee0.jpeg`}
                 alt="Hannah Almira Amora"
                 className="w-full h-full object-cover object-top"
               />
